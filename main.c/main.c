@@ -6,8 +6,8 @@ int main(int argc, char *argv[]) {
     int *ptr;
     ptr = &vec[0];
     for (int i = 0; i < 5; i++) {
-        printf("%d ", vec[i]);
-        printf("%d\n",*(ptr+i));
+        printf("vector[%d] %d ",i, vec[i]);
+        printf("%d\n",*(ptr++));
     }
 
     return 0;
